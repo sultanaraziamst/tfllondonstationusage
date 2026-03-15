@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Trained model cache (large binary files — retrain locally)
+models/rf_model.pkl
+models/feature_cols.pkl
+
+# Data files (too large / not yours to redistribute)
+data/TfL_stations.csv
+data/Stations_20220221.csv
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
